@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Tutor Chatbox</title>
+  <meta name="description"
+        content="A simple dark‑mode chatbox tutor that replies to every question instantly." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="chat-container">
+    <section class="chat-window" id="chatWindow" aria-live="polite"></section>
+
+    <form class="chat-input" id="chatForm">
+      <input type="text"
+             id="userInput"
+             placeholder="Ask me anything…"
+             autocomplete="off"
+             required />
+      <button type="submit" aria-label="Send message">Send</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
